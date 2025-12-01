@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindBlow Facts - Get Ready to Go Viral! 🚀</title>
+    <meta name="description" content="Discover mind-blowing facts that will blow your mind! Share with friends and watch the views skyrocket!">
+    <meta property="og:title" content="MindBlow Facts - This Will Blow Your Mind!">
+    <meta property="og:description" content="I just discovered the most mind-blowing fact ever! You won't believe this...">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/FF6B6B/FFFFFF?text=MindBlow+Facts">
+    <meta property="og:url" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">
+                <span class="logo-text">MindBlow</span>
+                <span class="logo-accent">Facts</span>
+                <span class="logo-emoji">🤯</span>
+            </h1>
+            <div class="header-controls">
+                <div class="viral-badge">
+                    <i class="fas fa-fire"></i>
+                    <span id="viewCount">0</span> people blown away!
+                </div>
+                <button class="settings-btn" id="settingsBtn" title="Settings">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="fact-container">
+                <div class="fact-card" id="factCard">
+                    <div class="fact-category" id="factCategory">
+                        <i class="fas fa-brain"></i>
+                        <span>Mind-Blowing</span>
+                    </div>
+                    <div class="fact-text" id="factText">
+                        Click the button below to discover something that will literally blow your mind!
+                    </div>
+                    <div class="fact-reaction" id="factReaction">
+                        <button class="reaction-btn" id="mindBlownBtn">
+                            <span class="reaction-icon">🤯</span>
+                            <span class="reaction-text">Mind Blown!</span>
+                            <span class="reaction-count" id="mindBlownCount">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="primary-btn" id="generateBtn">
+                    <i class="fas fa-magic"></i>
+                    Generate New Fact
+                </button>
+                
+                <div class="share-buttons">
+                    <button class="share-btn twitter" id="shareTwitter">
+                        <i class="fab fa-twitter"></i>
+                        Tweet This
+                    </button>
+                    <button class="share-btn facebook" id="shareFacebook">
+                        <i class="fab fa-facebook-f"></i>
+                        Share
+                    </button>
+                    <button class="share-btn whatsapp" id="shareWhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                        Share
+                    </button>
+                    <button class="share-btn copy" id="copyLink">
+                        <i class="fas fa-link"></i>
+                        Copy Link
+                    </button>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <div class="stat-item">
+                    <i class="fas fa-fire"></i>
+                    <span class="stat-number" id="totalShares">0</span>
+                    <span class="stat-label">Shares</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    <span class="stat-number" id="totalReactions">0</span>
+                    <span class="stat-label">Reactions</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-globe"></i>
+                    <span class="stat-number" id="viralScore">0</span>
+                    <span class="stat-label">Viral Score</span>
+                </div>
+            </div>
+        </main>
+
+        <div class="floating-emojis">
+            <span class="emoji">🤯</span>
+            <span class="emoji">🚀</span>
+            <span class="emoji">⚡</span>
+            <span class="emoji">🔥</span>
+            <span class="emoji">💫</span>
+        </div>
+
+        <div class="notification" id="notification">
+            <i class="fas fa-check-circle"></i>
+            <span id="notificationText">Link copied to clipboard!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
